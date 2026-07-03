@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+
+  .carousel-container {
+    width: 95%;
+  }
+
+  .carousel img {
+    height: 250px;
+  }
+
+  .producto-card img {
+    height: 200px;
+  }
+
+}
